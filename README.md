@@ -1,87 +1,118 @@
 <div align="center">
 
-# 🥙 KepliLahmacun
-
-### Hearts of Iron IV için alternatif tarih Türkiye modları
-
-*"Ya şöyle olsaydı?" sorusunu odak ağaçlarına, olaylara ve haritalara dökiyorum.*
-
-![Hearts of Iron IV](https://img.shields.io/badge/Hearts%20of%20Iron%20IV-1.19.*-1a1a1a?style=for-the-badge)
-![Paradox](https://img.shields.io/badge/Paradox-Interactive-6a0dad?style=for-the-badge)
-![AI](https://img.shields.io/badge/Yapay%20Zeka-Destekli-0a7ea4?style=for-the-badge)
-![Lisans](https://img.shields.io/badge/Lisans-MIT-2ea44f?style=for-the-badge)
-![Mod Sayısı](https://img.shields.io/badge/Mod-6-d4a017?style=for-the-badge)
-
-[🎮 Modlar](#-modlar) · [📦 Kurulum](#-kurulum) · [⚙️ Gereksinimler](#️-gereksinimler) · [❓ SSS](#-sık-sorulan-sorular) · [📬 İletişim](#-iletişim)
-
-</div>
-
----
-
-## 👋 Hakkımda
-
-Merhaba! Ben **Hearts of Iron IV** için **alternatif tarih temalı Türkiye modları** yapıyorum. Odak ağaçları, olay zincirleri, kararlar, haritalar ve yerelleştirme dahil her şey **yapay zeka desteğiyle** hazırlanıyor ve **MIT lisansıyla açık kaynak** olarak paylaşılıyor.
-
-- 🇹🇷 Odak noktam: Türkiye'nin farklı tarih yolları
-- 🤖 Üretim yöntemi: Yapay zeka destekli kod, olay, odak ve dokümantasyon
-- 🔓 Hepsi açık kaynak, fork'lamaya ve katkıya açık
-
----
-
-## 🎮 Modlar
-
-Her mod ayrı bir repo; kurulum ayrıntıları her repo'nun kendi README'sinde.
-
-| Mod | Konu | Sürüm | HOI4 | Repo |
-|---|---|---|---|---|
-| 🏛️ **12 Eylul 1980** | 12 Eylül darbesi; olaylar, MGK/Meclis, yeni odaklar | `1.0` | `1.19.*` | [12Eylul1980](https://github.com/KepliLahmacun/12Eylul1980) |
-| 🚀 **Better Turkey: New Rise** | Odaklar, kararlar, askerî-sivil içerik | `1.0` | `1.19.*` | [BetterTurkeyNewRise](https://github.com/KepliLahmacun/BetterTurkeyNewRise) |
-| 🗺️ **Make Better More Turkey** | Harita, MIO, scripted GUI, medal, çift dil | `0.1` | `1.15.*` ⚠️ | [MakeBetterMoreTurkey](https://github.com/KepliLahmacun/MakeBetterMoreTurkey) |
-| 🌊 **Sevr'den Doğan Trabzon** | Sèvres sonrası doğan Trabzon; özel harita, bayrak, odaklar | `0.1.0` | `1.19.*` | [SevrdenDoganTrabzon](https://github.com/KepliLahmacun/SevrdenDoganTrabzon) |
-| 🐺 **Şef'in Yolu** (`TurkeyMod`) | Atatürk kurtulur; ortak gövde + 4 dışlayıcı yol + `kemalism` | `0.1` | `1.19.*` | [TurkeyMod](https://github.com/KepliLahmacun/TurkeyMod) |
-| 🌑 **Turkey Eclipse** | Harita, BOP, super event, geniş odak ağacı | `1.0` | `1.19.*` | [Turkey_Eclipse](https://github.com/KepliLahmacun/Turkey_Eclipse) |
-
-> ⚠️ `MakeBetterMoreTurkey` **1.15.\*** hedefler. Diğerleriyle sürümünü karıştırmayın.
-
-<details>
-<summary><b>🔎 Hangi modu seçmeliyim?</b></summary>
+<img src="assets/banner.svg" alt="KepliLahmacun — Hearts of Iron IV alternatif tarih Türkiye modları" width="100%">
 
 <br>
 
-- **Darbe ve siyasi gerilim** seviyorsan → *12 Eylul 1980*
-- **Klasik, geniş bir Türkiye genişleme/gelişme deneyimi** istiyorsan → *Better Turkey: New Rise* veya *Turkey Eclipse*
-- **Farklı ideolojik yollar** arıyorsan → *Şef'in Yolu*
-- **Alternatif harita ve farklı bir başlangıç** istiyorsan → *Sevr'den Doğan Trabzon*
-- **Eski sürümde (1.15) oynuyorsan** → *Make Better More Turkey*
+![Hearts of Iron IV](https://img.shields.io/badge/Hearts%20of%20Iron%20IV-1.19.*-1a1a1a?style=for-the-badge&logo=steam&logoColor=white)
+![Paradox](https://img.shields.io/badge/Paradox-Interactive-6a0dad?style=for-the-badge)
+![Yapay Zeka](https://img.shields.io/badge/Yapay%20Zeka-Destekli-0a7ea4?style=for-the-badge)
+![MIT](https://img.shields.io/badge/Lisans-MIT-2ea44f?style=for-the-badge)
+
+**[🎮 Modlar](#-modlar)** &nbsp;·&nbsp; **[🧬 Mimari](#-şefin-yolu-mimarisi)** &nbsp;·&nbsp; **[📦 Kurulum](#-kurulum)** &nbsp;·&nbsp; **[⚙️ Gereksinimler](#️-gereksinimler)** &nbsp;·&nbsp; **[❓ SSS](#-sss)** &nbsp;·&nbsp; **[🤝 Katkı](#-katkı)**
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 👋 Merhaba
+
+Ben **Hearts of Iron IV** için **alternatif tarih temalı Türkiye modları** yapıyorum. Odak ağaçları, olay zincirleri, kararlar, haritalar ve yerelleştirme dahil her şey **yapay zeka desteğiyle** hazırlanıyor ve **MIT lisansıyla açık kaynak** olarak paylaşılıyor.
+
+> *"Ya Sevr uygulansaydı? Ya 12 Eylül başka türlü gelseydi? Ya Atatürk kurtulsaydı?"*
+> Bu soruların her biri bir mod.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🎮 Modlar
+
+Her mod ayrı bir repo. Karta tıklayarak repo'ya gidebilirsin.
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/KepliLahmacun/12Eylul1980"><img src="assets/card-12eylul.svg" alt="12 Eylül 1980"></a></td>
+<td width="50%"><a href="https://github.com/KepliLahmacun/BetterTurkeyNewRise"><img src="assets/card-newrise.svg" alt="Better Turkey: New Rise"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/KepliLahmacun/TurkeyMod"><img src="assets/card-sef.svg" alt="Şef'in Yolu"></a></td>
+<td width="50%"><a href="https://github.com/KepliLahmacun/Turkey_Eclipse"><img src="assets/card-eclipse.svg" alt="Turkey Eclipse"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/KepliLahmacun/SevrdenDoganTrabzon"><img src="assets/card-trabzon.svg" alt="Sevr'den Doğan Trabzon"></a></td>
+<td width="50%"><a href="https://github.com/KepliLahmacun/MakeBetterMoreTurkey"><img src="assets/card-makebetter.svg" alt="Make Better More Turkey"></a></td>
+</tr>
+</table>
+
+> ⚠️ **Make Better More Turkey** `1.15.*` hedefler. Diğer modlar `1.19.*` (Operation Postern). Sürümleri karıştırma.
+
+<details>
+<summary><b>🧭 Hangi modu seçmeliyim?</b></summary>
+
+<br>
+
+| İstediğin | Mod |
+|---|---|
+| Darbe, MGK ve siyasi gerilim | **12 Eylul 1980** |
+| Geniş bir Türkiye gelişim deneyimi | **Better Turkey: New Rise**, **Turkey Eclipse** |
+| Birbirini dışlayan ideolojik yollar | **Şef'in Yolu** |
+| Alternatif harita ve farklı başlangıç | **Sevr'den Doğan Trabzon** |
+| Eski sürümde (1.15) oynamak | **Make Better More Turkey** |
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🧬 Şef'in Yolu Mimarisi
+
+`TurkeyMod` ortak bir gövde üzerinde, birbirini dışlayan **4 yol** ve yeni bir **`kemalism`** ideolojisi kullanır.
+
+```mermaid
+flowchart LR
+    A([🎬 Atatürk kurtulur]) --> B[Ortak gövde<br/>vanilla Türkiye ağacı +<br/>Fading Father zinciri]
+    B --> C{Yol seçimi}
+    C --> D1[Yol 1]
+    C --> D2[Yol 2]
+    C --> D3[Yol 3]
+    C --> D4[Yol 4]
+    D1 --> E[Yol olayları]
+    D2 --> E
+    D3 --> E
+    D4 --> E
+    E --> F([kemalism ideolojisi])
+
+    style A fill:#e30a17,stroke:#e30a17,color:#fff
+    style C fill:#1a1a1a,stroke:#e30a17,color:#fff
+    style F fill:#a855f7,stroke:#a855f7,color:#fff
+```
+
+> Diyagram, repo'daki yapıdan özetlenmiştir. Yolların isimleri için [TurkeyMod](https://github.com/KepliLahmacun/TurkeyMod) README'sine bak.
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## 📦 Kurulum
 
 Her repo'nun kökü doğrudan **mod klasörüdür**.
 
-**1.** Repo'yu indir veya clone'la, şu konuma koy:
+**1 · Dosyaları yerine koy**
 
-```
+```text
 Documents/Paradox Interactive/Hearts of Iron IV/mod/<REPO_ADI>
 ```
 
-**2.** Aynı `mod/` dizininde `<REPO_ADI>.mod` adında bir dosya oluştur:
+**2 · `.mod` dosyası oluştur** (aynı `mod/` dizininde, adı `<REPO_ADI>.mod`)
 
-```
+```ini
 name="<OYUN_ICI_AD>"
 path="mod/<REPO_ADI>"
 supported_version="1.19.*"
 ```
 
-> Hazır `descriptor.mod` içeriği her repo'nun README'sinde var. Bu depolarda makineye özel `path=` satırı bulunmaz, kendin eklersin.
+> Hazır `descriptor.mod` içeriği her repo'nun README'sinde. Bu depolarda makineye özel `path=` satırı bulunmaz, kendin eklersin.
 
-**3.** **Launcher**'da modu etkinleştir ve **yeni oyun** başlat.
+**3 · Launcher'da etkinleştir** ve **yeni oyun** başlat.
 
 <details>
-<summary><b>💡 Git ile kurulum (tek komut)</b></summary>
+<summary><b>⚡ Git ile tek komut</b></summary>
 
 <br>
 
@@ -94,32 +125,32 @@ Güncellemek için repo klasöründe `git pull` yeterli.
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## ⚙️ Gereksinimler
 
-| Gereksinim | Detay |
+| | Detay |
 |---|---|
-| **Oyun** | Hearts of Iron IV (Steam) |
-| **Sürüm** | Çoğu mod `1.19.*` (Operation Postern); `MakeBetterMoreTurkey` `1.15.*` |
-| **DLC** | **Şef'in Yolu** için *Battle for the Bosporus* gerekli (vanilla Türkiye ağacı + "Fading Father" zinciri). Diğerleri için ilgili repo README'sine bak |
-| **Dil** | Çoğu mod `localisation/english` kullanır, içerik Türkçe olabilir. Bazıları `turkish` ekler |
+| 🎮 **Oyun** | Hearts of Iron IV (Steam) |
+| 🏷️ **Sürüm** | Çoğu mod `1.19.*`; `MakeBetterMoreTurkey` `1.15.*` |
+| 💿 **DLC** | **Şef'in Yolu** için *Battle for the Bosporus* gerekli. Diğerleri için repo README'sine bak |
+| 🌐 | Çoğu mod `localisation/english` kullanır, içerik Türkçe olabilir. Bazıları `turkish` ekler |
 
 > 🔁 **Vanilla dosyaların üzerine yazan** modlar, oyun güncellenince yeniden eşlenmelidir.
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
-## ❓ Sık Sorulan Sorular
+## ❓ SSS
 
 <details>
-<summary><b>Oyun açılışta çöküyor / mod yüklenmiyor</b></summary>
+<summary><b>Oyun çöküyor veya mod yüklenmiyor</b></summary>
 
 <br>
 
-- Modun hedef sürümünün oyun sürümünle uyuştuğundan emin ol.
-- `.mod` dosyasındaki `path=` yolunu kontrol et.
-- Gerekli DLC'lerin yüklü olduğunu doğrula.
-- Başka bir mod aynı vanilla dosyaları eziyorsa, yükleme sırasını değiştir veya birini devre dışı bırak.
+1. Modun hedef sürümü oyun sürümünle uyuşuyor mu?
+2. `.mod` dosyasındaki `path=` doğru mu?
+3. Gerekli DLC'ler yüklü mü?
+4. Aynı vanilla dosyaları ezen başka bir mod var mı? Varsa birini kapat.
 
 </details>
 
@@ -128,63 +159,44 @@ Güncellemek için repo klasöründe `git pull` yeterli.
 
 <br>
 
-İlgili repo'da bir **issue** aç. Oyun içi hata mesajı (`error.log`) ve ne yaptığın çok işe yarar.
+İlgili repo'da **issue** aç. Oyun klasöründeki `error.log` içeriği ve ne yaptığın çok işe yarar.
 
 </details>
 
 <details>
-<summary><b>Modları kendi projemde kullanabilir miyim?</b></summary>
+<summary><b>Kodları kendi projemde kullanabilir miyim?</b></summary>
 
 <br>
 
-Evet. Kod ve üretilen içerik **MIT** lisanslı. Ancak vanilla Paradox materyalleri kendi şartlarına tabidir.
+Evet, kod ve üretilen içerik **MIT** lisanslı. Vanilla Paradox materyalleri ise kendi şartlarına tabidir.
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## 🤖 Yapay Zeka Notu
 
-Bu modlar **yapay zeka desteğiyle** (kod, olay, odak, localisation, dokümantasyon) hazırlanmıştır.
+Kod, olay, odak, localisation ve dokümantasyon **yapay zeka desteğiyle** hazırlanmıştır.
 
-> **Kapsamlı oyun içi testten geçmemiş olabilir.** Hatalar, kırık referanslar veya denge sorunları çıkabilir. Bulduğunda issue açman büyük yardım olur. 🙏
-
----
+> **Kapsamlı oyun içi testten geçmemiş olabilir.** Hatalar, kırık referanslar veya denge sorunları çıkabilir. Bulursan issue açman büyük yardım olur. 🙏
 
 ## 🤝 Katkı
 
 - 🐛 **Hata bildir:** ilgili repo'da issue aç
-- 💡 **Fikir öner:** yeni odak, olay veya yol fikirlerin için issue/discussion kullan
-- 🔧 **Pull request:** düzeltmeler ve iyileştirmeler memnuniyetle karşılanır
-- ⭐ **Beğendiysen** repo'ya yıldız bırak
+- 💡 **Fikir öner:** yeni odak, olay veya yol fikirleri için issue aç
+- 🔧 **Pull request:** düzeltmeler ve iyileştirmeler açık
+- ⭐ **Beğendiysen** yıldız bırak
 
----
-
-## 📊 GitHub İstatistikleri
+<img src="assets/divider.svg" width="100%" alt="">
 
 <div align="center">
 
-![KepliLahmacun'un GitHub istatistikleri](https://github-readme-stats.vercel.app/api?username=KepliLahmacun&show_icons=true&theme=dark&hide_border=true)
+![GitHub istatistikleri](https://github-readme-stats.vercel.app/api?username=KepliLahmacun&show_icons=true&theme=dark&hide_border=true&bg_color=0e1424&title_color=e30a17&icon_color=e30a17)
 
-</div>
+<br>
 
----
+**Kod ve üretilen içerik MIT lisanslıdır.** Vanilla Hearts of Iron IV dosyaları ve Paradox Interactive materyalleri kendi şartlarına tabidir.
 
-## 📄 Lisans
-
-Kod ve üretilen içerik **MIT** ile lisanslıdır (her repo'da `LICENSE` dosyası var).
-
-**Vanilla Hearts of Iron IV dosyaları, resmî içerik ve üzerine yazılan/kopyalanan Paradox Interactive materyalleri kendi şartlarına tabidir.**
-
----
-
-## 📬 İletişim
-
-- 🐞 **Sorun/bug:** ilgili repo'nun *Issues* sekmesi
-- 👤 **Profil:** [@KepliLahmacun](https://github.com/KepliLahmacun)
-
-<div align="center">
-
-<sub>Bu profil README'si modların yapısına göre düzenlenmiştir. Hearts of Iron IV, Paradox Interactive'e aittir; bu modlar resmî değildir.</sub>
+<sub>Hearts of Iron IV, Paradox Interactive'e aittir. Bu modlar resmî değildir.</sub>
 
 </div>
